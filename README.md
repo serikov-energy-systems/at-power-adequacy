@@ -108,3 +108,5 @@ pytest -q                                  # offline tests with synthetic data
 - Weather: [Open-Meteo](https://open-meteo.com), CC BY 4.0; ERA5: Copernicus Climate Change Service (Hersbach et al., 2020); river discharge: GloFAS v4, Copernicus Emergency Management Service.
 - Generation, load, installed capacity, reservoir filling and cross-border flows: ENTSO-E Transparency Platform.
 - When2Heat COP coefficients: Ruhnau, O., Hirth, L. and Praktiknjo, A. (2019). Time series of heat demand and heat pump efficiency for energy system modeling. Scientific Data 6, 189.
+
+Code: MIT licence. Data keep the licences of their sources.
